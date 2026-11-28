@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T15:54:05.452816+08:00",
+  "checkedAt": "2026-11-29T04:09:25.428992+08:00",
   "newestPublishedAt": "2026-11-27T00:00:00+08:00",
   "status": "partial",
   "sources": [
@@ -8,7 +8,7 @@
       "id": "365-wash",
       "status": "partial",
       "count": 8,
-      "failedArticles": 2
+      "failedArticles": 1
     },
     {
       "id": "365-food",
@@ -25,7 +25,7 @@
     {
       "id": "cips",
       "status": "ok",
-      "count": 61,
+      "count": 60,
       "failedArticles": 0
     },
     {
@@ -1653,20 +1653,6 @@
       "title": "2026“长城杯”世界斗鱼锦标赛报名开启！",
       "url": "https://www.cipscom.com/ShowNews/25573.htm",
       "publishedAt": "2026-06-05T00:00:00+08:00",
-      "source": "CIPS 官网",
-      "sourceId": "cips",
-      "categories": [
-        "行业动态"
-      ],
-      "kind": "展会动态",
-      "summary": "",
-      "datePrecision": "day"
-    },
-    {
-      "id": "f23f667cdc3839367cfd",
-      "title": "创新生万象 | “长城杯”创新奖报名开启！",
-      "url": "https://www.cipscom.com/ShowNews/25565.htm",
-      "publishedAt": "2026-06-02T00:00:00+08:00",
       "source": "CIPS 官网",
       "sourceId": "cips",
       "categories": [
