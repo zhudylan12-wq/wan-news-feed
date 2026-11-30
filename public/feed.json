@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T04:35:30.668678+08:00",
-  "newestPublishedAt": "2026-11-27T00:00:00+08:00",
+  "checkedAt": "2026-11-30T16:29:27.464819+08:00",
+  "newestPublishedAt": "2026-11-30T00:00:00+08:00",
   "status": "partial",
   "sources": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "cips",
       "status": "ok",
-      "count": 60,
+      "count": 61,
       "failedArticles": 0
     },
     {
@@ -42,6 +42,20 @@
     }
   ],
   "items": [
+    {
+      "id": "0f473d483ce813e6523f",
+      "title": "可持续 向未来 | 第四届「绿动掌印 宠爱地球」可持续发展主题活动全景回顾",
+      "url": "https://www.cipscom.com/ShowNews/25751.htm",
+      "publishedAt": "2026-11-30T00:00:00+08:00",
+      "source": "CIPS 官网",
+      "sourceId": "cips",
+      "categories": [
+        "行业动态"
+      ],
+      "kind": "展会动态",
+      "summary": "",
+      "datePrecision": "day"
+    },
     {
       "id": "a82e6a667214e210873a",
       "title": "合规贸易 国际共生｜“绮异杯”全球两爬产业对话 ——国际两栖爬行动物高峰论坛圆满落幕",
