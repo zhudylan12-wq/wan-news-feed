@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T18:56:52.698016+08:00",
+  "checkedAt": "2026-12-03T23:05:36.146983+08:00",
   "newestPublishedAt": "2026-12-02T00:00:00+08:00",
-  "status": "partial",
+  "status": "ok",
   "sources": [
     {
       "id": "365-wash",
-      "status": "partial",
+      "status": "ok",
       "count": 8,
-      "failedArticles": 1
+      "failedArticles": 0
     },
     {
       "id": "365-food",
@@ -18,9 +18,9 @@
     },
     {
       "id": "365-industry",
-      "status": "partial",
-      "count": 13,
-      "failedArticles": 2
+      "status": "ok",
+      "count": 14,
+      "failedArticles": 0
     },
     {
       "id": "cips",
@@ -69,6 +69,19 @@
       "kind": "展会动态",
       "summary": "",
       "datePrecision": "day"
+    },
+    {
+      "id": "9031bdcbd139f9995d70",
+      "title": "规范养犬行为，《北京市养犬管理条例》将于2027年4月1日起实施",
+      "url": "https://www.chongwu365.com/news/2611897619.html",
+      "publishedAt": "2026-11-28T09:35:00+08:00",
+      "source": "宠物365",
+      "sourceId": "365-industry",
+      "categories": [
+        "行业动态"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
     },
     {
       "id": "a82e6a667214e210873a",
