@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T23:05:36.146983+08:00",
+  "checkedAt": "2026-12-04T21:26:57.352168+08:00",
   "newestPublishedAt": "2026-12-02T00:00:00+08:00",
-  "status": "ok",
+  "status": "partial",
   "sources": [
     {
       "id": "365-wash",
-      "status": "ok",
+      "status": "partial",
       "count": 8,
-      "failedArticles": 0
+      "failedArticles": 1
     },
     {
       "id": "365-food",
@@ -18,15 +18,14 @@
     },
     {
       "id": "365-industry",
-      "status": "ok",
+      "status": "partial",
       "count": 14,
-      "failedArticles": 0
+      "failedArticles": 1
     },
     {
       "id": "cips",
-      "status": "ok",
-      "count": 61,
-      "failedArticles": 0
+      "status": "error",
+      "detail": "HTTPError"
     },
     {
       "id": "cns-finance",
