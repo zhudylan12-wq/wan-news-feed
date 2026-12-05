@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T15:53:09.234779+08:00",
+  "checkedAt": "2026-12-06T04:33:36.189621+08:00",
   "newestPublishedAt": "2026-12-02T00:00:00+08:00",
   "status": "partial",
   "sources": [
@@ -24,8 +24,9 @@
     },
     {
       "id": "cips",
-      "status": "error",
-      "detail": "HTTPError"
+      "status": "ok",
+      "count": 0,
+      "failedArticles": 0
     },
     {
       "id": "cns-finance",
