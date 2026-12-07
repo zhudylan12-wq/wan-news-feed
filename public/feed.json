@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T04:35:20.570807+08:00",
+  "checkedAt": "2026-12-07T16:20:03.669055+08:00",
   "newestPublishedAt": "2026-12-02T00:00:00+08:00",
   "status": "partial",
   "sources": [
     {
       "id": "365-wash",
-      "status": "partial",
+      "status": "ok",
       "count": 8,
-      "failedArticles": 1
+      "failedArticles": 0
     },
     {
       "id": "365-food",
@@ -18,9 +18,9 @@
     },
     {
       "id": "365-industry",
-      "status": "partial",
+      "status": "ok",
       "count": 14,
-      "failedArticles": 1
+      "failedArticles": 0
     },
     {
       "id": "cips",
