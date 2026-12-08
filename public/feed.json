@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T10:05:32.517345+08:00",
-  "newestPublishedAt": "2026-12-02T00:00:00+08:00",
+  "checkedAt": "2026-12-09T07:35:38.312905+08:00",
+  "newestPublishedAt": "2026-12-08T23:16:10+08:00",
   "status": "partial",
   "sources": [
     {
@@ -18,9 +18,9 @@
     },
     {
       "id": "365-industry",
-      "status": "ok",
+      "status": "partial",
       "count": 14,
-      "failedArticles": 0
+      "failedArticles": 1
     },
     {
       "id": "cips",
@@ -30,7 +30,7 @@
     {
       "id": "cns-finance",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "failedArticles": 0
     },
     {
@@ -41,6 +41,19 @@
     }
   ],
   "items": [
+    {
+      "id": "e284b8a7289a411382d7",
+      "title": "中新网评：“WANPY顽皮”卖个宠物粮，何须拿AI擦边",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745187.shtml",
+      "publishedAt": "2026-12-08T23:16:10+08:00",
+      "source": "中国新闻网",
+      "sourceId": "cns-finance",
+      "categories": [
+        "行业动态"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
+    },
     {
       "id": "a568d8fbc6d8dcaf1d16",
       "title": "SRBA行业年度盛典（上）丨七场对话直击产业内核，华绒奖荣耀加冕",
