@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T07:35:38.312905+08:00",
+  "checkedAt": "2026-12-09T19:30:49.498571+08:00",
   "newestPublishedAt": "2026-12-08T23:16:10+08:00",
   "status": "partial",
   "sources": [
@@ -30,7 +30,7 @@
     {
       "id": "cns-finance",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "failedArticles": 0
     },
     {
