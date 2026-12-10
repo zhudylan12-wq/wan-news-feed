@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T19:30:49.498571+08:00",
-  "newestPublishedAt": "2026-12-08T23:16:10+08:00",
+  "checkedAt": "2026-12-10T11:09:40.850332+08:00",
+  "newestPublishedAt": "2026-12-09T23:07:54+08:00",
   "status": "partial",
   "sources": [
     {
@@ -36,11 +36,24 @@
     {
       "id": "cns-society",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "failedArticles": 0
     }
   ],
   "items": [
+    {
+      "id": "1f027211cd3a08b1318a",
+      "title": "猫粮广告镜头对准女性裙底，品牌致歉称“AI自动生成”......AI不是躲避责任的“免死金牌”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745863.shtml",
+      "publishedAt": "2026-12-09T23:07:54+08:00",
+      "source": "中国新闻网",
+      "sourceId": "cns-society",
+      "categories": [
+        "营养鲜食"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
+    },
     {
       "id": "e284b8a7289a411382d7",
       "title": "中新网评：“WANPY顽皮”卖个宠物粮，何须拿AI擦边",
