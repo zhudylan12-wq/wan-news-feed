@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T11:09:40.850332+08:00",
+  "checkedAt": "2026-12-11T13:54:48.880023+08:00",
   "newestPublishedAt": "2026-12-09T23:07:54+08:00",
   "status": "partial",
   "sources": [
@@ -12,15 +12,15 @@
     },
     {
       "id": "365-food",
-      "status": "ok",
-      "count": 15,
-      "failedArticles": 0
+      "status": "partial",
+      "count": 14,
+      "failedArticles": 1
     },
     {
       "id": "365-industry",
       "status": "partial",
-      "count": 14,
-      "failedArticles": 1
+      "count": 13,
+      "failedArticles": 2
     },
     {
       "id": "cips",
@@ -36,7 +36,7 @@
     {
       "id": "cns-society",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "failedArticles": 0
     }
   ],
