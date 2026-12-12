@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T13:54:48.880023+08:00",
-  "newestPublishedAt": "2026-12-09T23:07:54+08:00",
+  "checkedAt": "2026-12-12T13:54:04.603223+08:00",
+  "newestPublishedAt": "2026-12-11T22:19:18+08:00",
   "status": "partial",
   "sources": [
     {
@@ -12,15 +12,15 @@
     },
     {
       "id": "365-food",
-      "status": "partial",
-      "count": 14,
-      "failedArticles": 1
+      "status": "ok",
+      "count": 15,
+      "failedArticles": 0
     },
     {
       "id": "365-industry",
-      "status": "partial",
-      "count": 13,
-      "failedArticles": 2
+      "status": "ok",
+      "count": 14,
+      "failedArticles": 0
     },
     {
       "id": "cips",
@@ -30,7 +30,7 @@
     {
       "id": "cns-finance",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "failedArticles": 0
     },
     {
@@ -41,6 +41,33 @@
     }
   ],
   "items": [
+    {
+      "id": "036811e3c20dd93ca29f",
+      "title": "手搓AI小猫月入超10万元 AI短视频渗透到宠物赛道",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746908.shtml",
+      "publishedAt": "2026-12-11T22:19:18+08:00",
+      "source": "中国新闻网",
+      "sourceId": "cns-finance",
+      "categories": [
+        "行业动态"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
+    },
+    {
+      "id": "42a7a6c2de16151f1c78",
+      "title": "福贝宠物牵头起草烘焙宠粮新标准，比乐母公司以研发与制造力推动品类规范化",
+      "url": "https://www.chongwu365.com/news/2612776636.html",
+      "publishedAt": "2026-12-10T13:59:00+08:00",
+      "source": "宠物365",
+      "sourceId": "365-industry",
+      "categories": [
+        "营养鲜食",
+        "行业动态"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
+    },
     {
       "id": "1f027211cd3a08b1318a",
       "title": "猫粮广告镜头对准女性裙底，品牌致歉称“AI自动生成”......AI不是躲避责任的“免死金牌”",
@@ -1663,34 +1690,6 @@
       "title": "重磅官宣｜2026 CIPS 宠物零售与服务国际产业大会定档",
       "url": "https://www.cipscom.com/ShowNews/25592.htm",
       "publishedAt": "2026-06-18T00:00:00+08:00",
-      "source": "CIPS 官网",
-      "sourceId": "cips",
-      "categories": [
-        "行业动态"
-      ],
-      "kind": "展会动态",
-      "summary": "",
-      "datePrecision": "day"
-    },
-    {
-      "id": "a4d9de855e968c544267",
-      "title": "活动预告 | 第五届全球宠物电商大会 · 突破内卷，寻找第二增长曲线",
-      "url": "https://www.cipscom.com/ShowNews/25587.htm",
-      "publishedAt": "2026-06-15T00:00:00+08:00",
-      "source": "CIPS 官网",
-      "sourceId": "cips",
-      "categories": [
-        "行业动态"
-      ],
-      "kind": "展会动态",
-      "summary": "",
-      "datePrecision": "day"
-    },
-    {
-      "id": "e64677bddbaa98184f18",
-      "title": "当出海风起，宠物品类的下一站在哪？",
-      "url": "https://www.cipscom.com/ShowNews/25586.htm",
-      "publishedAt": "2026-06-15T00:00:00+08:00",
       "source": "CIPS 官网",
       "sourceId": "cips",
       "categories": [
