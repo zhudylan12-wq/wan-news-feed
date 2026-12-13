@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T13:54:04.603223+08:00",
+  "checkedAt": "2026-12-13T12:31:31.797121+08:00",
   "newestPublishedAt": "2026-12-11T22:19:18+08:00",
   "status": "partial",
   "sources": [
@@ -18,9 +18,9 @@
     },
     {
       "id": "365-industry",
-      "status": "ok",
+      "status": "partial",
       "count": 14,
-      "failedArticles": 0
+      "failedArticles": 1
     },
     {
       "id": "cips",
@@ -30,7 +30,7 @@
     {
       "id": "cns-finance",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "failedArticles": 0
     },
     {
