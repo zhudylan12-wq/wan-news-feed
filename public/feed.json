@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T18:06:17.533050+08:00",
-  "newestPublishedAt": "2026-12-11T22:19:18+08:00",
+  "checkedAt": "2026-12-16T13:58:21.321052+08:00",
+  "newestPublishedAt": "2026-12-16T11:52:00+08:00",
   "status": "partial",
   "sources": [
     {
       "id": "365-wash",
-      "status": "partial",
+      "status": "ok",
       "count": 8,
-      "failedArticles": 1
+      "failedArticles": 0
     },
     {
       "id": "365-food",
@@ -18,9 +18,9 @@
     },
     {
       "id": "365-industry",
-      "status": "partial",
+      "status": "ok",
       "count": 14,
-      "failedArticles": 1
+      "failedArticles": 0
     },
     {
       "id": "cips",
@@ -41,6 +41,33 @@
     }
   ],
   "items": [
+    {
+      "id": "9723b05a3ac30e533b73",
+      "title": "宠爱王国CKU®×珮特巴迪达成战略合作，开启城市人宠共生新时代",
+      "url": "https://www.chongwu365.com/news/2612799935.html",
+      "publishedAt": "2026-12-16T11:52:00+08:00",
+      "source": "宠物365",
+      "sourceId": "365-industry",
+      "categories": [
+        "行业动态"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
+    },
+    {
+      "id": "c0505b439b186ea76ecc",
+      "title": "乖宝宠物捐赠50万元驰援甘肃会宁地震灾区",
+      "url": "https://www.chongwu365.com/news/2612675535.html",
+      "publishedAt": "2026-12-15T22:10:00+08:00",
+      "source": "宠物365",
+      "sourceId": "365-industry",
+      "categories": [
+        "营养鲜食",
+        "行业动态"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
+    },
     {
       "id": "036811e3c20dd93ca29f",
       "title": "手搓AI小猫月入超10万元 AI短视频渗透到宠物赛道",
