@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T05:07:17.359266+08:00",
+  "checkedAt": "2026-12-17T13:56:34.974520+08:00",
   "newestPublishedAt": "2026-12-16T11:52:00+08:00",
   "status": "partial",
   "sources": [
@@ -18,9 +18,9 @@
     },
     {
       "id": "365-industry",
-      "status": "partial",
+      "status": "ok",
       "count": 14,
-      "failedArticles": 1
+      "failedArticles": 0
     },
     {
       "id": "cips",
