@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T13:28:17.382903+08:00",
+  "checkedAt": "2026-12-19T01:43:55.174952+08:00",
   "newestPublishedAt": "2026-12-16T11:52:00+08:00",
   "status": "partial",
   "sources": [
@@ -19,8 +19,8 @@
     {
       "id": "365-industry",
       "status": "partial",
-      "count": 14,
-      "failedArticles": 1
+      "count": 13,
+      "failedArticles": 2
     },
     {
       "id": "cips",
@@ -1689,20 +1689,6 @@
       "title": "万店赋能中国行 | 合肥、深圳双城同期告捷",
       "url": "https://www.cipscom.com/ShowNews/25609.htm",
       "publishedAt": "2026-06-24T00:00:00+08:00",
-      "source": "CIPS 官网",
-      "sourceId": "cips",
-      "categories": [
-        "行业动态"
-      ],
-      "kind": "展会动态",
-      "summary": "",
-      "datePrecision": "day"
-    },
-    {
-      "id": "19510e0ab2c6571f9005",
-      "title": "重磅发布全新分组细则！2026“长城杯”世界金鱼锦标赛与您相约广州",
-      "url": "https://www.cipscom.com/ShowNews/25594.htm",
-      "publishedAt": "2026-06-22T00:00:00+08:00",
       "source": "CIPS 官网",
       "sourceId": "cips",
       "categories": [
