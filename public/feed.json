@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T13:17:47.419348+08:00",
-  "newestPublishedAt": "2026-12-16T11:52:00+08:00",
+  "checkedAt": "2026-12-20T01:08:16.268006+08:00",
+  "newestPublishedAt": "2026-12-19T21:16:10+08:00",
   "status": "partial",
   "sources": [
     {
@@ -36,11 +36,24 @@
     {
       "id": "cns-society",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "failedArticles": 0
     }
   ],
   "items": [
+    {
+      "id": "28bb1fba4afcdf101ae0",
+      "title": "宠物也能一起飞！外国网红博主在北京解锁出行新体验",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
+      "publishedAt": "2026-12-19T21:16:10+08:00",
+      "source": "中国新闻网",
+      "sourceId": "cns-society",
+      "categories": [
+        "行业动态"
+      ],
+      "kind": "媒体资讯",
+      "summary": ""
+    },
     {
       "id": "9723b05a3ac30e533b73",
       "title": "宠爱王国CKU®×珮特巴迪达成战略合作，开启城市人宠共生新时代",
