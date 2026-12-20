@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T13:07:18.035345+08:00",
+  "checkedAt": "2026-12-21T01:21:29.081113+08:00",
   "newestPublishedAt": "2026-12-19T21:16:10+08:00",
   "status": "partial",
   "sources": [
@@ -36,7 +36,7 @@
     {
       "id": "cns-society",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "failedArticles": 0
     }
   ],
@@ -1696,20 +1696,6 @@
       ],
       "kind": "媒体资讯",
       "summary": ""
-    },
-    {
-      "id": "88fd39997e79eaed312f",
-      "title": "万店赋能中国行 | 合肥、深圳双城同期告捷",
-      "url": "https://www.cipscom.com/ShowNews/25609.htm",
-      "publishedAt": "2026-06-24T00:00:00+08:00",
-      "source": "CIPS 官网",
-      "sourceId": "cips",
-      "categories": [
-        "行业动态"
-      ],
-      "kind": "展会动态",
-      "summary": "",
-      "datePrecision": "day"
     }
   ]
 }
