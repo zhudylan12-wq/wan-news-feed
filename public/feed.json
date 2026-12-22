@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T05:06:08.404231+08:00",
+  "checkedAt": "2026-12-22T14:47:13.091798+08:00",
   "newestPublishedAt": "2026-12-19T21:16:10+08:00",
   "status": "partial",
   "sources": [
@@ -1683,19 +1683,6 @@
       "kind": "展会动态",
       "summary": "",
       "datePrecision": "day"
-    },
-    {
-      "id": "9c1aae77ae3b824c2eb3",
-      "title": "蓝森然Blue Forest荣获「2026澳大利亚宠物科技创新大奖」",
-      "url": "https://www.chongwu365.com/news/2606889628.html",
-      "publishedAt": "2026-06-25T10:18:00+08:00",
-      "source": "宠物365",
-      "sourceId": "365-wash",
-      "categories": [
-        "宠物洗美"
-      ],
-      "kind": "媒体资讯",
-      "summary": ""
     }
   ]
 }
