@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T14:47:13.091798+08:00",
+  "checkedAt": "2026-12-23T03:22:41.242215+08:00",
   "newestPublishedAt": "2026-12-19T21:16:10+08:00",
   "status": "partial",
   "sources": [
     {
       "id": "365-wash",
       "status": "partial",
-      "count": 8,
-      "failedArticles": 1
+      "count": 7,
+      "failedArticles": 2
     },
     {
       "id": "365-food",
