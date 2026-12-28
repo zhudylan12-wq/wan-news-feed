@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T14:43:55.955835+08:00",
+  "checkedAt": "2026-12-29T06:32:04.721256+08:00",
   "newestPublishedAt": "2026-12-19T21:16:10+08:00",
   "status": "partial",
   "sources": [
@@ -1661,20 +1661,6 @@
       "title": "第二届CIPS国际宠业大会 | 首批嘉宾阵容揭晓",
       "url": "https://www.cipscom.com/ShowNews/25614.htm",
       "publishedAt": "2026-07-03T00:00:00+08:00",
-      "source": "CIPS 官网",
-      "sourceId": "cips",
-      "categories": [
-        "行业动态"
-      ],
-      "kind": "展会动态",
-      "summary": "",
-      "datePrecision": "day"
-    },
-    {
-      "id": "7a318ccb9545998aaad7",
-      "title": "第四届「绿动掌印 宠爱地球」 | “绿色先锋”可持续月度集结 ①",
-      "url": "https://www.cipscom.com/ShowNews/25613.htm",
-      "publishedAt": "2026-07-02T00:00:00+08:00",
       "source": "CIPS 官网",
       "sourceId": "cips",
       "categories": [
