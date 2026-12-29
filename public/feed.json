@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T15:13:32.838030+08:00",
+  "checkedAt": "2026-12-30T04:00:05.692697+08:00",
   "newestPublishedAt": "2026-12-19T21:16:10+08:00",
   "status": "partial",
   "sources": [
@@ -1647,20 +1647,6 @@
       "title": "万店赋能海外行｜马来西亚站今日启幕，泰国站7月13日即将开启！",
       "url": "https://www.cipscom.com/ShowNews/25623.htm",
       "publishedAt": "2026-07-10T00:00:00+08:00",
-      "source": "CIPS 官网",
-      "sourceId": "cips",
-      "categories": [
-        "行业动态"
-      ],
-      "kind": "展会动态",
-      "summary": "",
-      "datePrecision": "day"
-    },
-    {
-      "id": "cd6300b4b63397a07e7d",
-      "title": "第二届CIPS国际宠业大会 | 首批嘉宾阵容揭晓",
-      "url": "https://www.cipscom.com/ShowNews/25614.htm",
-      "publishedAt": "2026-07-03T00:00:00+08:00",
       "source": "CIPS 官网",
       "sourceId": "cips",
       "categories": [
