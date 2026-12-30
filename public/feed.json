@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T14:36:09.161969+08:00",
+  "checkedAt": "2026-12-31T03:36:36.299881+08:00",
   "newestPublishedAt": "2026-12-19T21:16:10+08:00",
   "status": "partial",
   "sources": [
@@ -35,9 +35,8 @@
     },
     {
       "id": "cns-society",
-      "status": "ok",
-      "count": 0,
-      "failedArticles": 0
+      "status": "error",
+      "detail": "ParseError"
     }
   ],
   "items": [
