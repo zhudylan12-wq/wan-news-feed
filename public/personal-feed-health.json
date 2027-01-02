@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T15:25:23.823050+08:00",
+  "checkedAt": "2027-01-02T14:54:53.162641+08:00",
   "status": "ok",
   "itemCount": 76,
-  "addedCount": 2,
+  "addedCount": 0,
   "sources": [
     {
       "id": "aespa-youtube",
       "account": "aespa",
       "status": "ok",
-      "checkedAt": "2027-01-01T15:25:23.823050+08:00",
+      "checkedAt": "2027-01-02T14:54:53.162641+08:00",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T15:25:23.823050+08:00",
+      "lastSuccessAt": "2027-01-02T14:54:53.162641+08:00",
       "newestId": "youtube-pKXURq9SpvM",
       "newestPublishedAt": "2027-01-01T00:01:16+08:00"
     },
@@ -19,9 +19,9 @@
       "id": "a2o-youtube",
       "account": "A2O WORLD",
       "status": "ok",
-      "checkedAt": "2027-01-01T15:25:23.823050+08:00",
+      "checkedAt": "2027-01-02T14:54:53.162641+08:00",
       "count": 8,
-      "lastSuccessAt": "2027-01-01T15:25:23.823050+08:00",
+      "lastSuccessAt": "2027-01-02T14:54:53.162641+08:00",
       "newestId": "youtube-G_ej20-QWng",
       "newestPublishedAt": "2026-11-13T17:00:36+08:00"
     },
@@ -29,9 +29,9 @@
       "id": "a2o-may-bilibili",
       "account": "A2O_MAY",
       "status": "ok",
-      "checkedAt": "2027-01-01T15:25:23.823050+08:00",
+      "checkedAt": "2027-01-02T14:54:53.162641+08:00",
       "count": 6,
-      "lastSuccessAt": "2027-01-01T15:25:23.823050+08:00",
+      "lastSuccessAt": "2027-01-02T14:54:53.162641+08:00",
       "newestId": "bili-BV1jo2szPEmB",
       "newestPublishedAt": "2026-12-31T17:00:00+08:00"
     },
@@ -39,9 +39,9 @@
       "id": "links-bilibili",
       "account": "Linksphotograph",
       "status": "ok",
-      "checkedAt": "2027-01-01T15:25:23.823050+08:00",
+      "checkedAt": "2027-01-02T14:54:53.162641+08:00",
       "count": 4,
-      "lastSuccessAt": "2027-01-01T15:25:23.823050+08:00",
+      "lastSuccessAt": "2027-01-02T14:54:53.162641+08:00",
       "newestId": "bili-BV19naF66Ezb",
       "newestPublishedAt": "2026-09-24T12:00:00+08:00"
     },
@@ -49,9 +49,9 @@
       "id": "jack-bilibili",
       "account": "杰克小兔",
       "status": "ok",
-      "checkedAt": "2027-01-01T15:25:23.823050+08:00",
+      "checkedAt": "2027-01-02T14:54:53.162641+08:00",
       "count": 5,
-      "lastSuccessAt": "2027-01-01T15:25:23.823050+08:00",
+      "lastSuccessAt": "2027-01-02T14:54:53.162641+08:00",
       "newestId": "bili-BV1JShG6jEEe",
       "newestPublishedAt": "2026-11-21T12:10:00+08:00"
     },
@@ -59,9 +59,9 @@
       "id": "lawrence-bilibili",
       "account": "小鹿Lawrence",
       "status": "ok",
-      "checkedAt": "2027-01-01T15:25:23.823050+08:00",
+      "checkedAt": "2027-01-02T14:54:53.162641+08:00",
       "count": 3,
-      "lastSuccessAt": "2027-01-01T15:25:23.823050+08:00",
+      "lastSuccessAt": "2027-01-02T14:54:53.162641+08:00",
       "newestId": "bili-BV1kbb56DEkM",
       "newestPublishedAt": "2026-09-08T18:00:00+08:00"
     }
